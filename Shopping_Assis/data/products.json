@@ -1,0 +1,58 @@
+[
+  {
+    "id": "oats-001",
+    "name": "Quaker Classic Rolled Oats",
+    "brand": "Quaker",
+    "category": "oats",
+    "price": 4.99,
+    "rating": 4.8,
+    "reviews": [
+      {"user": "Alice", "rating": 5, "comment": "Great breakfast staple, cooks perfectly."},
+      {"user": "Rahul", "rating": 4, "comment": "Fresh taste and very filling."}
+    ],
+    "description": "Whole grain rolled oats for breakfast, smoothies, and baked goods.",
+    "image": "oats01.png"
+  },
+  {
+    "id": "oats-002",
+    "name": "Bob's Red Mill Organic Old Fashioned Oats",
+    "brand": "Bob's Red Mill",
+    "category": "oats",
+    "price": 6.49,
+    "rating": 4.9,
+    "reviews": [
+      {"user": "Mira", "rating": 5, "comment": "Organic and delicious. Perfect texture."},
+      {"user": "James", "rating": 4, "comment": "Excellent quality, great for overnight oats."}
+    ],
+    "description": "Certified organic old fashioned oats with a hearty texture and mild flavor.",
+    "image": "oats02.png"
+  },
+  {
+    "id": "granola-001",
+    "name": "Nature's Path Gluten-Free Granola",
+    "brand": "Nature's Path",
+    "category": "granola",
+    "price": 7.25,
+    "rating": 4.6,
+    "reviews": [
+      {"user": "Priya", "rating": 5, "comment": "Crunchy and lightly sweet, perfect with yogurt."},
+      {"user": "Leo", "rating": 4, "comment": "Nice flavor, a little pricey but high quality."}
+    ],
+    "description": "A crunchy gluten-free granola mix with roasted oats and dried fruit.",
+    "image": "granola01.png"
+  },
+  {
+    "id": "muesli-001",
+    "name": "PureHarvest Muesli Oats Blend",
+    "brand": "PureHarvest",
+    "category": "oats",
+    "price": 5.95,
+    "rating": 4.5,
+    "reviews": [
+      {"user": "Sara", "rating": 5, "comment": "Balanced mix of oats, nuts, and seeds."},
+      {"user": "Dev", "rating": 4, "comment": "Healthy and tasty, great for breakfast."}
+    ],
+    "description": "Muesli oat blend with nuts, seeds, and dried berries for a better morning meal.",
+    "image": "muesli01.png"
+  }
+]
